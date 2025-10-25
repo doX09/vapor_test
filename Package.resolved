@@ -1,5 +1,5 @@
 {
-  "originHash" : "60f7f7b565f624e9f4bdfcc144dea1321fd2a48a1462aa429b97c5906e84d077",
+  "originHash" : "90ecc5beee146fd669aaa95cfd85585ebf4042ded3a89475a7d066bfeae6d822",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -29,12 +29,12 @@
       }
     },
     {
-      "identity" : "ikigajson",
+      "identity" : "metacodable",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/orlandos-nl/IkigaJSON.git",
+      "location" : "https://github.com/SwiftyLab/MetaCodable.git",
       "state" : {
-        "revision" : "17cc2f9d7fb03b6027ec1f6702c9b66be7cd9c6e",
-        "version" : "2.3.2"
+        "revision" : "e2b09b4ceed09c972adb7f48572446d07a1c0e16",
+        "version" : "1.5.0"
       }
     },
     {
@@ -62,6 +62,15 @@
       "state" : {
         "revision" : "87e50f483c54e6efd60e885f7f5aa946cee68023",
         "version" : "1.2.1"
+      }
+    },
+    {
+      "identity" : "swift-argument-parser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-argument-parser.git",
+      "state" : {
+        "revision" : "cdd0ef3755280949551dc26dee5de9ddeda89f54",
+        "version" : "1.6.2"
       }
     },
     {
@@ -233,6 +242,15 @@
       "state" : {
         "revision" : "0fcc4c9c2d58dd98504c06f7308c86de775396ff",
         "version" : "2.9.0"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-syntax.git",
+      "state" : {
+        "revision" : "f99ae8aa18f0cf0d53481901f88a0991dc3bd4a2",
+        "version" : "601.0.1"
       }
     },
     {

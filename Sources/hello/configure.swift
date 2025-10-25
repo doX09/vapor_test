@@ -1,27 +1,37 @@
 import Vapor
-import IkigaJSON
+import MetaCodable
 
 // configures your application
 public func configure(_ app: Application) async throws {
-    // uncomment to serve files from /Public folder
-    // app.middleware.use(FileMiddleware(publicDirectory: app.directory.publicDirectory))
-    var user = JSONObject()
-    user["username"] = "Joannis"
-    user["roles"] = ["admin", "moderator", "user"] as JSONArray
-    user["programmer"] = true
+    // JSON 数据
+    let jsonString = """
+    {
+      "code": 200,
+      "msg": "Success",
+      "data": {
+        "taskStatus": "processing",
+        "songStatus": 30
+      }
+    }
+    """
 
-    print(user.string)
-
-    print(user["username"].string)
+    // 解码
+    do {
+        let decoder = JSONDecoder()
+        let response = try decoder.decode(Coordinate.self, from: jsonString.data(using: .utf8)!)
+        print(response)
+    } catch {
+        print("Decoding error: \(error)")
+    }
     
-    var decoder = IkigaJSONDecoder()
-    let mo = try decoder.decode(User.self, from: ["id": 3, "name": "asdads"])
-    print(mo)
-    // register routes
     try routes(app)
 }
 
-struct User: Codable {
-    let id: Int
-    let name: String
+@Codable
+struct Coordinate {
+    var latitude: Double
+    var longitude: Double
+
+    @CodedIn("additionalInfo")
+    var elevation: Double
 }
